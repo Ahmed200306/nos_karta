@@ -1,0 +1,32 @@
+name: nos_karta
+description: نص كارطة - لعبة جماعية جزائرية محلية بدون إنترنت (هاتف واحد + شبكة محلية LAN مع دعم iPhone).
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  shared_preferences: ^2.2.3
+  qr_flutter: ^4.1.0
+  audioplayers: ^6.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/data/words_dz.json
+    - assets/web/index.html
+    - assets/sounds/tap.wav
+    - assets/sounds/tick.wav
+    - assets/sounds/alarm.wav
+    - assets/sounds/reveal.wav
+    - assets/sounds/win.wav
